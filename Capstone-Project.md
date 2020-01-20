@@ -1,6 +1,6 @@
 # Coursera Capstone
 ## IBM Applied Data Science Capstone Project
-### Recommend places to open a new Indian Restaurant in New Delhi, India
+### Project Title: Recommend places to open a new Indian Restaurant in New Delhi, India
 
 #### From: Piyush Jain
 #### Date: January,2020
